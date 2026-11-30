@@ -11,4 +11,5 @@ export const KNOWN_IMAGES = [
   '/img/logos/linkedin_learning.png',
   '/img/logos/udemy.png',
   '/img/logos/tcs.png',
+  '/img/logos/claude-ai-brandmark.svg',
 ] as const;
