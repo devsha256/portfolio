@@ -9,6 +9,7 @@ export const KNOWN_IMAGES = [
   '/img/certifications/aws-cp.png',
   '/img/certifications/edureka.png',
   '/img/certifications/claude-certified-developer-foundations.png',
+  '/img/certifications/claude-certified-architect-foundations.png',
   '/img/logos/linkedin_learning.png',
   '/img/logos/udemy.png',
   '/img/logos/tcs.png',
